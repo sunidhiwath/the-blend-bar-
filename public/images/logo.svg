@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" fill="none" role="img" aria-label="The Blend Bar logo">
+  <!-- Minimalist emblem: chalice/glass silhouette with creamy swirl & straw -->
+  <g transform="translate(8, 6)">
+    <rect x="0" y="0" width="52" height="52" rx="16" fill="#FAF6EE" stroke="#D4BFA4" stroke-width="1.5"/>
+    <!-- Angled straw -->
+    <path d="M30 9L25.5 22" stroke="#8D6E53" stroke-width="2" stroke-linecap="round"/>
+    <!-- Whipped swirl top -->
+    <path d="M18 22.5C18 18.2 21.6 15.5 26 15.5C30.4 15.5 34 18.2 34 22.5" stroke="#563D2A" stroke-width="2" stroke-linecap="round" fill="#F3ECE0"/>
+    <path d="M21 19C22.2 17.3 24 16.5 26 16.5" stroke="#C2A684" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- Glass vessel -->
+    <path d="M17 22.5H35L32.1 39.2C31.8 41.1 30.2 42.5 28.2 42.5H23.8C21.8 42.5 20.2 41.1 19.9 39.2L17 22.5Z" fill="#EFE4D4" stroke="#563D2A" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Blended wave inside glass -->
+    <path d="M18.6 31C21.5 28.8 24.5 33.2 27.6 31C29.8 29.4 31.8 29.8 33.5 30.8L32.1 39.2C31.8 41.1 30.2 42.5 28.2 42.5H23.8C21.8 42.5 20.2 41.1 19.9 39.2L18.6 31Z" fill="#C78E7F" fill-opacity="0.55"/>
+    <!-- Minimal sparkle dot -->
+    <circle cx="38.5" cy="14" r="2" fill="#D6AA55"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="72" y="31" font-family="Cormorant Garamond, Georgia, serif" font-size="25" font-weight="600" letter-spacing="0.04em" fill="#2E1F16">The Blend Bar</text>
+  <text x="73" y="45" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="8.6" font-weight="600" letter-spacing="0.28em" fill="#8D6E53">BLEND · SIP · REPEAT</text>
+</svg>

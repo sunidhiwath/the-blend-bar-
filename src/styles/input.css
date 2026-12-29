@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FDFBF7;
+    color: #2E1F16;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    letter-spacing: -0.015em;
+  }
+
+  ::selection {
+    background-color: #E5D5C0;
+    color: #2E1F16;
+  }
+
+  :focus-visible {
+    outline: 2px solid #8D6E53;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-cocoa-700 px-7 py-3.5 text-sm font-semibold tracking-wide text-cream-50 transition-all duration-300 hover:bg-cocoa-800 hover:shadow-lift active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-beige-300 bg-cream-50 px-7 py-3.5 text-sm font-semibold tracking-wide text-cocoa-700 transition-all duration-300 hover:border-cocoa-400 hover:bg-cream-200 active:scale-[0.98];
+  }
+
+  .btn-soft {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-cream-200 px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-cocoa-700 transition-all duration-300 hover:bg-beige-200;
+  }
+
+  .input-field {
+    @apply w-full rounded-2xl border border-beige-200 bg-cream-50 px-4 py-3 text-sm text-cocoa-800 placeholder:text-cocoa-300/70 transition-all duration-200 focus:border-cocoa-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-beige-200/70;
+  }
+
+  .card-surface {
+    @apply rounded-3xl border border-beige-200/80 bg-white/90 shadow-card backdrop-blur-sm;
+  }
+
+  .badge-pill {
+    @apply inline-flex items-center rounded-full px-3 py-1 text-[11px] font-semibold uppercase tracking-wider;
+  }
+
+  .eyebrow {
+    @apply inline-block text-xs font-semibold uppercase tracking-[0.22em] text-cocoa-400;
+  }
+}
+
+/* Scroll reveal animations (accessible — respects prefers-reduced-motion) */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-slow {
+    animation: none !important;
+  }
+}
+
+/* Blog article prose styling */
+.article-prose h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.85rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #2E1F16;
+  margin-top: 2.25rem;
+  margin-bottom: 0.9rem;
+}
+.article-prose h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #422E20;
+  margin-top: 1.65rem;
+  margin-bottom: 0.65rem;
+}
+.article-prose p {
+  color: #4A382B;
+  line-height: 1.85;
+  margin-bottom: 1.15rem;
+  font-size: 1.02rem;
+}
+.article-prose ul, .article-prose ol {
+  margin-bottom: 1.25rem;
+  padding-left: 1.4rem;
+  color: #4A382B;
+  line-height: 1.8;
+}
+.article-prose ul { list-style-type: disc; }
+.article-prose ol { list-style-type: decimal; }
+.article-prose li { margin-bottom: 0.45rem; }
+.article-prose a {
+  color: #6F523B;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+.article-prose a:hover { color: #2E1F16; }
+.article-prose blockquote {
+  border-left: 3px solid #C2A684;
+  background: #FAF6EE;
+  padding: 1.1rem 1.4rem;
+  border-radius: 0 1rem 1rem 0;
+  margin: 1.5rem 0;
+  font-style: italic;
+  color: #563D2A;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #FAF6EE; }
+::-webkit-scrollbar-thumb { background: #D4BFA4; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #A6876B; }

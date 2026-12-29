@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="The Blend Bar icon">
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#FAF6EE" stroke="#D4BFA4" stroke-width="2"/>
+  <path d="M36 12L31 27" stroke="#8D6E53" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M21 27.5C21 22 25.8 18.5 32 18.5C38.2 18.5 43 22 43 27.5" stroke="#422E20" stroke-width="2.5" stroke-linecap="round" fill="#F3ECE0"/>
+  <path d="M19.5 27.5H44.5L40.5 47.8C40.1 50.2 38 52 35.5 52H28.5C26 52 23.9 50.2 23.5 47.8L19.5 27.5Z" fill="#EFE4D4" stroke="#422E20" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M21.8 38C25.5 35.2 29.8 40.8 34 38C37 36 39.8 36.5 42.2 37.8L40.5 47.8C40.1 50.2 38 52 35.5 52H28.5C26 52 23.9 50.2 23.5 47.8L21.8 38Z" fill="#C78E7F" fill-opacity="0.62"/>
+  <circle cx="47.5" cy="17" r="2.6" fill="#D6AA55"/>
+</svg>
